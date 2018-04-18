@@ -1,4 +1,4 @@
-##Table of Contents
+## Table of Contents
 * File Structure
 * File Descriptions
 
@@ -39,7 +39,7 @@ sdnap/
 
 ```
 
-###File Descriptions
+### File Descriptions
 * **index.php** - main page that displays the table and buttons along with the data. 
 * **css/custom.css** - contains styling for the buttons
 * **css/myCSS.css** - contains styling for drag and drop file upload
